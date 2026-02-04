@@ -6,7 +6,7 @@
 
 ## 📺 Project Demo
 Watch demo vide: [https://vimeo.com/1159567855?share=copy&fl=sv&fe=ci](https://vimeo.com/1161757424?share=copy&fl=sv&fe=ci)
-> *Go the link above to watch AEGIS design a Binder Candidate for the Zika Virus in real-time.*
+> *Go the link above to watch AEGIS design a Binder Candidate for the SARS-CoV-2 in real-time.*
 
 The idea for AEGIS was born when I thought about the chaos of the COVID-19 pandemic. I watched as the world came to a standstill, waiting months for a vaccine while the virus spread unchecked
 
