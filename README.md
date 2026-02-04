@@ -93,3 +93,25 @@ Design Results: The top-ranked model, Model_1, achieved the strongest binding wi
 " AEGIS is not a cure generator. It is a decision-compression engine. AEGIS does not replace scientists. It amplifies them. "
 
 By shrinking the time between genome sequencing and scientifically credible, structurally validated hypotheses, AEGIS allows biology to begin sooner — when time matters most. The future of medicine is not AI replacing scientists. It is AI amplifying them.
+
+
+## 👇Here are some images:
+
+
+<img width="806" height="434" alt="image" src="https://github.com/user-attachments/assets/c20bba3b-cf2e-4eac-b9ec-201098697f1f" />
+
+
+
+* PyMol Software used for testing and visualizing AEGIS_V007 vs CoV-2 Spike protein
+<img width="806" height="434" alt="image" src="https://github.com/user-attachments/assets/709459b0-92c5-40cb-a5a9-2f8740779bc5" />
+
+
+
+* HDOCK analysis
+<img width="505" height="573" alt="image" src="https://github.com/user-attachments/assets/79330e5f-dd21-4169-8660-e11fafc1b2c2" />
+
+
+
+* Docking Analysis Table
+<img width="806" height="153" alt="image" src="https://github.com/user-attachments/assets/35ac0ce4-d733-49bc-ae76-8bf538e45790" />
+
