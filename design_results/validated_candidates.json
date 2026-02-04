@@ -1,0 +1,132 @@
+[
+  {
+    "name": "AEGIS_V007",
+    "sequence": "AEAKLKEALKEAKEALKEAKELKKEALKEAKELKEALKEALEKEVKELKKEALKEAKELKEAL",
+    "length": 60,
+    "pLDDT": 88.82,
+    "estimated_dG": -5.5,
+    "pdb_file": "structures/AEGIS_V007.pdb",
+    "iteration": 7,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 27.299999237060547
+  },
+  {
+    "name": "AEGIS_V006",
+    "sequence": "ALEHLKELAEKLQRELEKLAKELEKLAEHLEKLQRELAKLERELEKLAEKLQRELQKLALELAKLERELEA",
+    "length": 70,
+    "pLDDT": 87.89,
+    "estimated_dG": -6.7,
+    "pdb_file": "structures/AEGIS_V006.pdb",
+    "iteration": 6,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 30.780000686645508
+  },
+  {
+    "name": "AEGIS_V004",
+    "sequence": "EALEKEALKKALEAEAKELEAKLKAEEALEKALKKALEAEAKAELKKVFEWYQ",
+    "length": 50,
+    "pLDDT": 86.81,
+    "estimated_dG": -6.9,
+    "pdb_file": "structures/AEGIS_V004.pdb",
+    "iteration": 4,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 23.010000228881836
+  },
+  {
+    "name": "AEGIS_V010",
+    "sequence": "LSELEKLFAKLAEALKKLEEEVHELVKKLREKVKELLAKFIELLKHEVVKALEELEE",
+    "length": 60,
+    "pLDDT": 86.18,
+    "estimated_dG": -6.6,
+    "pdb_file": "structures/AEGIS_V010.pdb",
+    "iteration": 10,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 24.690000534057617
+  },
+  {
+    "name": "AEGIS_V003",
+    "sequence": "AEAKKLEELLKEAIAAREEALKEEKRLLAEVAQEKLESLLEAKKLEQVAHEIKEL",
+    "length": 50,
+    "pLDDT": 84.67,
+    "estimated_dG": -6.8,
+    "pdb_file": "structures/AEGIS_V003.pdb",
+    "iteration": 3,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 23.8799991607666
+  },
+  {
+    "name": "AEGIS_V005",
+    "sequence": "ALELLAKLLEQFLKEVHKLLSQYFRDLLANLFREIAKYLKDLERWVKELADRLEQFYK",
+    "length": 60,
+    "pLDDT": 83.66,
+    "estimated_dG": -7.1,
+    "pdb_file": "structures/AEGIS_V005.pdb",
+    "iteration": 5,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 25.049999237060547
+  },
+  {
+    "name": "AEGIS_V011",
+    "sequence": "ALEHVKEALEQYFRQVAELLKDIWQYIDLVKRLENWAKLEHQVGDALVQEAKR",
+    "length": 50,
+    "pLDDT": 83.64,
+    "estimated_dG": -6.9,
+    "pdb_file": "structures/AEGIS_V011.pdb",
+    "iteration": 11,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 23.06999969482422
+  },
+  {
+    "name": "AEGIS_V009",
+    "sequence": "KELLMNAQYFKEVRAQWLEKYKELLMNAQYFKEVRAQWLKAKELALEHLAKAEQWLNKYKELLMNAQYFKEVRAQWLK",
+    "length": 77,
+    "pLDDT": 82.68,
+    "estimated_dG": -6.4,
+    "pdb_file": "structures/AEGIS_V009.pdb",
+    "iteration": 9,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 33.779998779296875
+  },
+  {
+    "name": "AEGIS_V008",
+    "sequence": "LSEVEKLRVIVYFKALVEHFKDAVSKLTKFIKELLPNWVAYGDKIKRVQKLFKLV",
+    "length": 50,
+    "pLDDT": 81.11,
+    "estimated_dG": -6.2,
+    "pdb_file": "structures/AEGIS_V008.pdb",
+    "iteration": 8,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 23.549999237060547
+  },
+  {
+    "name": "AEGIS_V002",
+    "sequence": "AEKLEQWLKELKEKLENEQKLAEKEWAKLEQWLAEKEWAKLEKELAKLEKQWLAKLE",
+    "length": 51,
+    "pLDDT": 80.7,
+    "estimated_dG": -6.5,
+    "pdb_file": "structures/AEGIS_V002.pdb",
+    "iteration": 2,
+    "secondary_structure": {
+      "error": "[WinError 2] The system cannot find the file specified"
+    },
+    "radius_of_gyration": 24.649999618530273
+  }
+]

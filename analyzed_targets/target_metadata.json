@@ -1,0 +1,11 @@
+{
+  "virus_name": "Severe acute respiratory syndrome coronavirus 2",
+  "target_protein": "Spike glycoprotein",
+  "uniprot_id": "A0A6B9XJC0",
+  "sequence_length": 1273,
+  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "confidence": "high",
+  "source": "UniProt",
+  "validated": true,
+  "fasta_source": "fasta_files/covid_sample.fasta"
+}

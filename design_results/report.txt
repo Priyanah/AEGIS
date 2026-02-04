@@ -1,0 +1,104 @@
+
+AEGIS DESIGN RESULTS
+======================================================================
+
+TARGET
+  Virus:     Severe acute respiratory syndrome coronavirus 2
+  Protein:   Spike glycoprotein
+  UniProt:   A0A6B9XJC0
+  Length:    1273 AA
+
+SUMMARY
+  Candidates Generated: 10
+  Pass Rate: 10 / 100 iterations
+
+TOP CANDIDATES (sorted by pLDDT)
+──────────────────────────────────────────────────────────────────────
+
+#1 - AEGIS_V007
+  Sequence:     AEAKLKEALKEAKEALKEAKELKKEALKEAKELKEALKEALEKEVKELKKEALKEAKELKEAL
+  Length:       60 AA
+  pLDDT:        88.82
+  Est. dG:      -5.50 kcal/mol
+  Structure:    structures/AEGIS_V007.pdb
+  Rationale:    This iteration focuses on optimizing the helical content and charge distribution. The sequence is composed of repeated 'AKEALKE' motifs, which are des...
+
+#2 - AEGIS_V006
+  Sequence:     ALEHLKELAEKLQRELEKLAKELEKLAEHLEKLQRELAKLERELEKLAEKLQRELQKLALELAKLERELEA
+  Length:       70 AA
+  pLDDT:        87.89
+  Est. dG:      -6.70 kcal/mol
+  Structure:    structures/AEGIS_V006.pdb
+  Rationale:    This iteration focuses on improving the helical content and balancing charges. The sequence consists of repeats of a short motif (ALEHLKEL) designed t...
+
+#3 - AEGIS_V004
+  Sequence:     EALEKEALKKALEAEAKELEAKLKAEEALEKALKKALEAEAKAELKKVFEWYQ
+  Length:       50 AA
+  pLDDT:        86.81
+  Est. dG:      -6.90 kcal/mol
+  Structure:    structures/AEGIS_V004.pdb
+  Rationale:    This design uses a repeating 'EALEKA' motif with 'L' and 'A' favoring alpha-helix formation, and the alternating 'E' and 'K' residues balancing positi...
+
+#4 - AEGIS_V010
+  Sequence:     LSELEKLFAKLAEALKKLEEEVHELVKKLREKVKELLAKFIELLKHEVVKALEELEE
+  Length:       60 AA
+  pLDDT:        86.18
+  Est. dG:      -6.60 kcal/mol
+  Structure:    structures/AEGIS_V010.pdb
+  Rationale:    This design aims for a stable alpha-helical structure with a balance of hydrophobic and charged residues. The sequence consists of leucine (L), serine...
+
+#5 - AEGIS_V003
+  Sequence:     AEAKKLEELLKEAIAAREEALKEEKRLLAEVAQEKLESLLEAKKLEQVAHEIKEL
+  Length:       50 AA
+  pLDDT:        84.67
+  Est. dG:      -6.80 kcal/mol
+  Structure:    structures/AEGIS_V003.pdb
+  Rationale:    This design consists of repeating AEAKK and LEEL motifs which encourages alpha-helix formation.  The balanced positive (K, R) and negative (E) charges...
+
+#6 - AEGIS_V005
+  Sequence:     ALELLAKLLEQFLKEVHKLLSQYFRDLLANLFREIAKYLKDLERWVKELADRLEQFYK
+  Length:       60 AA
+  pLDDT:        83.66
+  Est. dG:      -7.10 kcal/mol
+  Structure:    structures/AEGIS_V005.pdb
+  Rationale:    This design prioritizes helical propensity and a balanced charge distribution. The sequence is built from leucine-rich alpha-helical motifs. The core ...
+
+#7 - AEGIS_V011
+  Sequence:     ALEHVKEALEQYFRQVAELLKDIWQYIDLVKRLENWAKLEHQVGDALVQEAKR
+  Length:       50 AA
+  pLDDT:        83.64
+  Est. dG:      -6.90 kcal/mol
+  Structure:    structures/AEGIS_V011.pdb
+  Rationale:    This design focuses on creating a stable alpha-helical structure with potential for interaction with the target sequence. The sequence contains a mix ...
+
+#8 - AEGIS_V009
+  Sequence:     KELLMNAQYFKEVRAQWLEKYKELLMNAQYFKEVRAQWLKAKELALEHLAKAEQWLNKYKELLMNAQYFKEVRAQWLK
+  Length:       77 AA
+  pLDDT:        82.68
+  Est. dG:      -6.40 kcal/mol
+  Structure:    structures/AEGIS_V009.pdb
+  Rationale:    This design builds on the previous successful designs. I am maintaining the alpha-helical propensity by repeating KELLMNAQYFKEVRAQWL. I've extended th...
+
+#9 - AEGIS_V008
+  Sequence:     LSEVEKLRVIVYFKALVEHFKDAVSKLTKFIKELLPNWVAYGDKIKRVQKLFKLV
+  Length:       50 AA
+  pLDDT:        81.11
+  Est. dG:      -6.20 kcal/mol
+  Structure:    structures/AEGIS_V008.pdb
+  Rationale:    This minibinder design focuses on a compact helical structure and potential interactions with the target Spike protein. The sequence incorporates a hy...
+
+#10 - AEGIS_V002
+  Sequence:     AEKLEQWLKELKEKLENEQKLAEKEWAKLEQWLAEKEWAKLEKELAKLEKQWLAKLE
+  Length:       51 AA
+  pLDDT:        80.70
+  Est. dG:      -6.50 kcal/mol
+  Structure:    structures/AEGIS_V002.pdb
+  Rationale:    This design prioritizes a stable helical structure with a repeating motif of 'AEKLEQWL'. This motif is designed to promote alpha-helix formation while...
+
+======================================================================
+NEXT STEPS:
+1. Visual inspection of structures (use PyMOL/ChimeraX)
+2. Molecular docking against target
+3. MD simulation for stability
+4. Experimental synthesis and testing
+======================================================================
